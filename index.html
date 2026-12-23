@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kirana Store Management</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Kirana Store</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Products</a>
+                <a href="#">Categories</a>
+                <a href="#">Inventory</a>
+                <a href="#">Customers</a>
+                <a href="#">Suppliers</a>
+                <a href="#">Sales & Billing</a>
+                <a href="#">Reports</a>
+            </nav>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back, Shopkeeper!</p>
+                </div>
+
+                <button id="addProductBtn">+ Add Product</button>
+            </header>
+
+
+            <!-- Statistics Cards -->
+            <section class="stats">
+
+                <div class="card">
+                    <h3>Total Products</h3>
+                    <p id="totalProducts">120</p>
+                </div>
+
+                <div class="card">
+                    <h3>Categories</h3>
+                    <p>8</p>
+                </div>
+
+                <div class="card">
+                    <h3>Today's Sales</h3>
+                    <p>₹4,500</p>
+                </div>
+
+                <div class="card">
+                    <h3>Low Stock</h3>
+                    <p>5</p>
+                </div>
+
+            </section>
+
+
+            <!-- Product Table -->
+            <section class="products-section">
+
+                <h2>Recent Products</h2>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Product Name</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="productTable">
+
+                        <tr>
+                            <td>1</td>
+                            <td>Parle-G</td>
+                            <td>Snacks</td>
+                            <td>₹10</td>
+                            <td>50</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>Amul Milk</td>
+                            <td>Dairy</td>
+                            <td>₹30</td>
+                            <td>20</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Fortune Oil</td>
+                            <td>Cooking Essentials</td>
+                            <td>₹150</td>
+                            <td>15</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
